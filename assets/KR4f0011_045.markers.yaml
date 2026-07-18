@@ -447,6 +447,7 @@ markers:
       ', id: KR4f0011_krp_045-bkkkrnewl92}
   - {type: line-break, offset: 1567, content: '', id: KR4f0011_SBCK_045-5a05}
   - {type: punctuation, offset: 1584, content: (, id: KR4f0011_krp_045-bkkpn1}
+  - {type: voice, offset: 1584, length: 62, name: note, id: n1}
   - {type: punctuation, offset: 1587, content: /, id: KR4f0011_krp_045-bkkpn2}
   - {type: punctuation, offset: 1590, content: ), id: KR4f0011_krp_045-bkkpn3}
   - {type: 'kr:newline', offset: 1590, content: '
@@ -824,6 +825,7 @@ markers:
       ', id: KR4f0011_krp_045-bkkkrnewl166}
   - {type: line-break, offset: 2892, content: '', id: KR4f0011_SBCK_045-8b02}
   - {type: punctuation, offset: 2904, content: (, id: KR4f0011_krp_045-bkkpn10}
+  - {type: voice, offset: 2904, length: 17, name: note, id: n2}
   - {type: substitution, offset: 2906, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   - {type: punctuation, offset: 2912, content: /, id: KR4f0011_krp_045-bkkpn11}
   - {type: substitution, offset: 2912, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
@@ -931,6 +933,7 @@ markers:
       ', id: KR4f0011_krp_045-bkkkrnewl188}
   - {type: line-break, offset: 3268, content: '', id: KR4f0011_SBCK_045-9b02}
   - {type: punctuation, offset: 3268, content: (, id: KR4f0011_krp_045-bkkpn15}
+  - {type: voice, offset: 3268, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 3272, content: ), id: KR4f0011_krp_045-bkkpn16}
   - {type: 'kr:newline', offset: 3272, content: '
 
@@ -1974,4 +1977,4 @@ markers:
 
       ', id: KR4f0011_krp_045-bkkkrnewl406}
   back: []
-hash: sha256:1d83c251b422127cae948f4cd06a6d8f92e55bf904925f317ee2e9d4ecbb4fcf
+hash: sha256:7c6551f56e7017f3b6feadc7ddba21d34ff707e82f1826ae4feef2a2b2f0d809
